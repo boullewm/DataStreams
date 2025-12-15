@@ -1,0 +1,22 @@
+public class SampleProgram {
+
+    private int counter;
+
+    public SampleProgram() {
+        counter = 0;
+    }
+
+    public void increment() {
+        counter++;
+    }
+
+    private void reset() {
+        counter = 0;
+    }
+
+    public static void main(String[] args) {
+        SampleProgram sp = new SampleProgram();
+        sp.increment();
+        System.out.println("Counter value: " + sp.counter);
+    }
+}
